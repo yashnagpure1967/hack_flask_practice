@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Edit Student</h2>
+
+<form method="post" action="/update/{{ student['id'] }}">
+
+    Name:
+    <input type="text" name="name" value="{{ student['name'] }}"><br><br>
+
+    Marks:
+    <input type="number" name="marks" value="{{ student['marks'] }}"><br><br>
+
+    <button type="submit">Update</button>
+
+</form>
+
+</body>
+</html>

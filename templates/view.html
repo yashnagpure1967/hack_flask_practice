@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Students List</h2>
+
+<table border="1">
+
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Marks</th>
+        <th>Actions</th>
+    </tr>
+
+    {% for s in students %}
+    <tr>
+        <td>{{ s["id"] }}</td>
+        <td>{{ s["name"] }}</td>
+        <td>{{ s["marks"] }}</td>
+        <td>
+            <a href="/edit/{{ s['id'] }}">Edit</a> |
+            <a href="/delete/{{ s['id'] }}">Delete</a>
+        </td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+<br>
+<a href="/">Back</a>
+
+</body>
+</html>
